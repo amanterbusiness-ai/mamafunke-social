@@ -1719,5 +1719,80 @@
       "youtube": "Was steht bei dir um 9:30 Uhr auf der Liste? Schreib uns, was dich heute belastet. Wir schicken dir deinen Satz. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #mamaalltag #beruf #wiedereinstieg #mamaleben #momtok\nKostenlos laden: mamafunke.de/yt"
     },
     "yt_titel": "09:30 Uhr. Konferenz in zehn Minuten. #shorts"
+  },
+  {
+    "id": "szene-s27-dezember-kopf",
+    "date": "2026-12-04",
+    "weekday": "Freitag",
+    "time": "19:00",
+    "kind": "reel",
+    "channels": [
+      "tiktok",
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "impulse": "mf-mental-load-004",
+    "hook": "Dezember im Kopf einer Mama.",
+    "hook_type": "gedanken",
+    "ki": true,
+    "caption": "Was steht bei dir gerade auf der Dezember-Liste? Mach den Mental-Load-Test: mamafunke.de/test. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #mentalload #mamaalltag #advent #mamaleben #momtok",
+    "media": {
+      "video": "media/szenen/reels/s27-dezember-kopf.mp4"
+    },
+    "captions": {
+      "youtube": "Was steht bei dir gerade auf der Dezember-Liste? Mach den Mental-Load-Test: mamafunke.de/test. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #mentalload #mamaalltag #advent #mamaleben #momtok\nKostenlos laden: mamafunke.de/yt"
+    },
+    "yt_titel": "Dezember im Kopf einer Mama. #shorts"
+  },
+  {
+    "id": "szene-s28-1645-basar",
+    "date": "2026-12-06",
+    "weekday": "Sonntag",
+    "time": "19:00",
+    "kind": "reel",
+    "channels": [
+      "tiktok",
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "impulse": "mf-grenzen-003",
+    "hook": "16:45 Uhr. Kita-Abholung.",
+    "hook_type": "pov",
+    "ki": true,
+    "caption": "Wie oft hast du diese Woche schon Ja gesagt? Schreib uns, was dich heute belastet. Wir schicken dir deinen Satz. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #grenzen #neinsagen #mamaalltag #mamaleben #momtok",
+    "media": {
+      "video": "media/szenen/reels/s28-1645-basar.mp4"
+    },
+    "captions": {
+      "youtube": "Wie oft hast du diese Woche schon Ja gesagt? Schreib uns, was dich heute belastet. Wir schicken dir deinen Satz. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #grenzen #neinsagen #mamaalltag #mamaleben #momtok\nKostenlos laden: mamafunke.de/yt"
+    },
+    "yt_titel": "16:45 Uhr. Kita-Abholung. #shorts"
+  },
+  {
+    "id": "szene-s29-1940-geschimpft",
+    "date": "2026-12-08",
+    "weekday": "Dienstag",
+    "time": "19:00",
+    "kind": "reel",
+    "channels": [
+      "tiktok",
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "impulse": "mf-schuldgefuehle-006",
+    "hook": "19:40 Uhr. Du hast heute laut geschimpft.",
+    "hook_type": "pov",
+    "ki": true,
+    "caption": "Kennst du diesen Abend? Gratis-Karten mit Sätzen für solche Tage: mamafunke.de/karten. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #schlechtesgewissen #mamaalltag #mamaleben #elternsein #momtok",
+    "media": {
+      "video": "media/szenen/reels/s29-1940-geschimpft.mp4"
+    },
+    "captions": {
+      "youtube": "Kennst du diesen Abend? Gratis-Karten mit Sätzen für solche Tage: mamafunke.de/karten. Die Alltagsszenen sind KI-generiert. Kostenlos laden, Link im Profil oder mamafunke.de #schlechtesgewissen #mamaalltag #mamaleben #elternsein #momtok\nKostenlos laden: mamafunke.de/yt"
+    },
+    "yt_titel": "19:40 Uhr. Du hast heute laut geschimpft. #shorts"
   }
 ]
